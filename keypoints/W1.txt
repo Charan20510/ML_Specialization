@@ -1,0 +1,39 @@
+#   machines as intillegent as humans => AGI Artificial General Intelligence
+
+#   In a regression application like predicting prices of houses, the learning 
+    ​algorithm has to predict numbers from infinitely many possible output numbers.
+
+#   Whereas in classification the learning algorithm has to make a prediction of ​a 
+    category, all of a small set of possible outputs.
+
+#   Unsupervised Learning => find structure or some pattern or just find something
+    interesting in unlabeled data.
+
+#   Jupyter Notebook
+        - Menubar
+        - Toolbar
+
+#   Regression Model => predicts numbers (Infinite many possible o/p's)
+    Classification Model => predicts categories (Small no. of possible o/p's)
+
+#   Linear Regression Terminology
+
+    - Training Set => Data used to train the model
+    - x => input variable / input feature
+    - y => output variable / target variable
+    - m => no. of training examples
+
+#   training set    =>  learning algorithm  =>  f (hypothesis / fxn)
+
+    x   =>  f   =>  y^ (y-hat)
+
+    #   y^ is estimate or prediction for y
+    #   f => model
+        x => i/p feature
+        y => prediction (y^)
+
+#   the models prediction is extimated value of y (estimated y)
+
+#   Linear Regression with one variable. (single feature x)
+                        (or)
+    Univariate linear regression
